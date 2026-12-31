@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
   <head>
     <meta charset="utf-8" />
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
@@ -25,13 +25,43 @@
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
     <title>めんちんどーじょー | チンイツ練習</title>
+    <style>
+      .new { padding: 10px 12px; background: #fff; }
+      .new > p { margin: 0 auto 6px; max-width: 316px; line-height: 20px; }
+      .new ul { list-style: none; margin: 0 auto; padding: 0; max-width: 316px; }
+      .app { display: flex; gap: 12px; }
+      .app-link { flex: none; width: 48px; font-size: 12px; line-height: 16px; text-align: center; white-space: nowrap; }
+      .app-link img { display: block; box-sizing: border-box; margin-bottom: 2px; border: 1px solid #9bcab4; border-radius: 11px; }
+      .app-detail p { margin: 0 0 6px; line-height: 20px; }
+      .stores { display: flex; flex-wrap: wrap; gap: 12px; line-height: 0; }
+      .web { margin-top: 4px; }
+      .web a { display: flex; align-items: baseline; gap: 12px; line-height: 24px; }
+      .web span { flex: none; width: 48px; font-size: 12px; text-align: center; }
+      @media (min-width: 900px) {
+        .new, .new ul { display: flex; justify-content: center; align-items: center; gap: 40px; }
+        .new > p, .new ul { margin: 0; max-width: none; white-space: nowrap; }
+        .web { margin: 0; }
+      }
+    </style>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
-    <p style="text-align: center;">
-      新バージョンができました。 →
-      <a href="https://menchin.p-craft.dev">めんちんどーじょー２</a>
-    </p>
+    <aside class="new" aria-labelledby="new-version">
+      <p id="new-version">新バージョンができました。</p>
+      <ul>
+        <li class="app">
+          <a class="app-link" href="https://paper-app.dev/ja/menchin-dojo/"><img src="%PUBLIC_URL%/app-icon.png" alt="めんちんどーじょー" width="48" height="48" />アプリ版</a>
+          <div class="app-detail">
+            <p>チンイツ何待ち・何切る練習アプリ</p>
+            <div class="stores">
+              <a href="https://apps.apple.com/jp/app/id6850017450?pt=129359373&amp;ct=menchin-web1&amp;mt=8"><img src="%PUBLIC_URL%/badge-app-store.svg" alt="App Store からダウンロード" width="109" height="40" /></a>
+              <a href="https://play.google.com/store/apps/details?id=dev.paperapp.menchindojo&amp;referrer=utm_source%3Def81sp.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dmenchin-web1"><img src="%PUBLIC_URL%/badge-google-play.png" alt="Google Play で手に入れよう" width="135" height="40" /></a>
+            </div>
+          </div>
+        </li>
+        <li class="web"><a href="https://menchin.p-craft.dev"><span>Web 版</span> めんちんどーじょー２</a></li>
+      </ul>
+    </aside>
     <div id="root"></div>
     <!--
       This HTML file is a template.
